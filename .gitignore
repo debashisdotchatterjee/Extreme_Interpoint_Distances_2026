@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+rerun/
+# The public release should not republish the FITS pixels or the image-bearing
+# panels until the underlying source survey rights have been checked.
+data/m13.fits
+results/figures/fig01_m13_fits_detected_points.png
+results/figures/fig01_m13_fits_detected_points.pdf
+results/figures/fig01_m13_verified_clean.pdf

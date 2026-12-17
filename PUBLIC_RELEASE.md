@@ -1,0 +1,3 @@
+# Public-upload subset
+
+This ZIP omits data/m13.fits and the three image-bearing Figure 1 files pending the underlying survey's permissions. All seven original tables, all other original plots, the two original Python scripts, extracted positions, verified regenerated tables, launcher, Colab notebook, and original checksum manifest are retained. To reproduce Figure 1 locally, run the launcher with --download or supply the exact FITS from the complete archive. The original Figure 1 files are retained in the complete private archive. Review coauthor approval, third-party data terms and code licensing before publication.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and acknowledge the data and software in attribution/DATA_AND_SOFTWARE_CREDITS.md."
+title: "Directional Marks of Extreme Interpoint Distances in Ellipsoids: Reproduction Materials"
+type: software
+authors:
+  - family-names: Chatterjee
+    given-names: Debashis
+preferred-citation:
+  type: unpublished
+  title: "Directional Marks of Extreme Interpoint Distances in Ellipsoids: Limit Theory and an Astronomical Illustration"
+  authors:
+    - family-names: Chatterjee
+      given-names: Debashis
+    - family-names: Henze
+      given-names: Norbert
+    - family-names: Jammalamadaka
+      given-names: S. Rao
+  year: 2026
