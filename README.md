@@ -4,20 +4,12 @@ Replication materials for **Directional Marks of Extreme Interpoint Distances
 in Ellipsoids: Limit Theory and an Astronomical Illustration**, Debashis
 Chatterjee, Norbert Henze and S. Rao Jammalamadaka.
 
-Proposed GitHub repository name: **Extreme_Interpoint_Distances_2026**.
+GitHub repository name: **Extreme_Interpoint_Distances_2026**.
 This is a local, review-ready project, not an assertion that a public repository
 already exists. Check the citation and permissions guidance below before release.
 
 ## Provenance
 
-The original archive `ellipsoid_extreme_astronomy_analysis.zip` was recovered
-from the earlier analysis. Both original Python scripts are preserved
-byte-for-byte in `src/`. All 16 original PNG/PDF figure files and all seven
-original CSV result tables are also byte-for-byte identical to those in the
-author-supplied original Overleaf archive. The extracted point-cloud CSV and
-original console report are included. `validation/original_sha256.csv` records
-the SHA-256 hashes. The two additional PDFs in the figure directory are
-redraws made in the manuscript revision, not borrowed graphics.
 
 - `src/ellipsoid_extreme_diameter_analysis.py`: original image-to-point-cloud
   analysis, PCA, extreme-pair diagnostics, subsampling, plots and tables.
